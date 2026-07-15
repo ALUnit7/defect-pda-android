@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- APK 下载目录：context.getExternalFilesDir(null) -->
+    <external-files-path name="apk" path="." />
+    <!-- 兜底：context.cacheDir -->
+    <cache-path name="cache" path="." />
+</paths>
